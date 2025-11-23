@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UTM Architect - Making Science</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Montserrat', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eef4fa',
+                100: '#cbdcf5',
+                200: '#9ebceb',
+                300: '#6d9cdf',
+                400: '#3e7dd4',
+                500: '#073763', // Classy Blue
+                600: '#062d52',
+                700: '#052340',
+                800: '#03192e',
+                900: '#020f1c',
+              },
+              secondary: {
+                DEFAULT: '#f0076f', // Dynamic Pink
+                50: '#fde6f1',
+                100: '#fbc2db',
+                200: '#f899c0',
+                300: '#f56fa4',
+                400: '#f24689',
+                500: '#f0076f',
+                600: '#c00659',
+                700: '#900443',
+                800: '#60032c',
+                900: '#300116',
+              },
+              gray: {
+                50: '#fafafa',
+                100: '#f2f2f2', // Techy Gray
+                200: '#e5e5e5',
+                300: '#d4d4d4',
+                400: '#9e9e9e', // Pearl Grey
+                500: '#7f7f7f', // Corporate Grey
+                600: '#525252',
+                700: '#404040',
+                800: '#262626',
+                900: '#1d1d1b', // Corporate Black (Finance)
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #f2f2f2;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "xlsx": "https://aistudiocdn.com/xlsx@^0.18.5",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
